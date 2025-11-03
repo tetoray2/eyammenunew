@@ -1,0 +1,43 @@
+
+[
+    {
+        "Category": "BAŞLANGIÇLAR",
+        "Turkish Name": "BAŞLANGIÇLAR",
+        "Arabic Name": "مقبلات"
+    },
+    {
+        "Category": "SALATA",
+        "Turkish Name": "SALATA",
+        "Arabic Name": "سلطة"
+    },
+    {
+        "Category": "KAHVALTI",
+        "Turkish Name": "KAHVALTI",
+        "Arabic Name": "فطور"
+    },
+    {
+        "Category": "DÖNER",
+        "Turkish Name": "DÖNER",
+        "Arabic Name": "شاورما"
+    },
+    {
+        "Category": "PIZZA",
+        "Turkish Name": "PIZZA",
+        "Arabic Name": "بيترا"
+    },
+    {
+        "Category": "BATI ANA YEMEKLER",
+        "Turkish Name": "BATI YEMEKLER",
+        "Arabic Name": "وجبات غربي"
+    },
+    {
+        "Category": "ŞAM YEMEKLER",
+        "Turkish Name": "ŞAM YEMEKLER",
+        "Arabic Name": "وجبات شرقي"
+    },
+    {
+        "Category": "IZGARA",
+        "Turkish Name": "IZGARA",
+        "Arabic Name": "مشاوي"
+    }
+]

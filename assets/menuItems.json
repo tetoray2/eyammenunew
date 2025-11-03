@@ -1,0 +1,624 @@
+
+[
+  {
+    "Arabic Name": "صحن فلافل",
+    "Turkish Name": "Falafel Tabağı",
+    "Price": "220",
+    "Turkish Description": "(10 Adet)Falafel - Tahin Sosu - Humus",
+    "Arabic Description": "فلافل (10 قطعة) مع صلصة الطحينة وسلطة.",
+    "Photo URL": "https://drive.google.com/file/d/1gW-9xTunduZne5Tr8ox22tO6mNLBCfY1/view?usp=drive_link",
+    "category": "KAHVALTI"
+  },
+  {
+    "Arabic Name": "فلافل عربي",
+    "Turkish Name": "Arap Falafel Porsiyon",
+    "Price": "225",
+    "Turkish Description": "(4 Dilim)Falafel Dürüm - Tahin Sosu - Salata İle",
+    "Arabic Description": "فلافل (4 قطع) مع صلصة الطحينة وسلطة.",
+    "Photo URL": "https://drive.google.com/file/d/1EBuRkd7CSrjpfSVvqG1G5uboij58aqXR/view?usp=drive_link",
+    "category": "KAHVALTI"
+  },
+  {
+    "Arabic Name": "صحن فول بحمض وزيت.بطحينة",
+    "Turkish Name": "Zeytinyağlı-Yoğurtlu Bakla Tabağı",
+    "Price": "180",
+    "Turkish Description": "Limon suyu - sarımsak ve zeytinyağı ile bakla",
+    "Arabic Description": "فول مع عصير ليمون - ثوم وزيت زيتون.",
+    "Photo URL": "https://drive.google.com/file/d/1q77jLpSoub-4mW9Psl4USDZMmIYTc0tK/view?usp=drive_link",
+    "category": "KAHVALTI"
+  },
+  {
+    "Arabic Name": "صحن حمص بحمض وزيت",
+    "Turkish Name": "Zeytinyağlı-Yoğurtlu Nuhut Tabağı",
+    "Price": "170",
+    "Turkish Description": "Limon suyu - sarımsak ve zeytinyağı ile nohut",
+    "Arabic Description": "حمص مع عصير ليمون - ثوم وزيت زيتون.",
+    "Photo URL": "https://drive.google.com/file/d/1G2o6M01NapTxAjQD0Mz_ES5T1NSR6vAx/view?usp=drive_link",
+    "category": "KAHVALTI"
+  },
+  {
+    "Arabic Name": "فتة بالسمنة بالمكسرات",
+    "Turkish Name": "Kuruyemişli Tereyağlı Fatteh",
+    "Price": "235",
+    "Turkish Description": "Kızarmış Ekmek - Nohut - Sos - Kuruyemiş - Tereyağı",
+    "Arabic Description": "خبز مقلي - حمص حب - صوص - مكسرات - سمنة",
+    "Photo URL": "https://drive.google.com/file/d/17YvgRCxFaclPSWaOYD5iguD6EsXOi0Ew/view?usp=drive_link",
+    "category": "KAHVALTI"
+  },
+  {
+    "Arabic Name": "صحن مسبحة مع شاورما",
+    "Turkish Name": "Nohut Üstü Döner Tabağı",
+    "Price": "315",
+    "Turkish Description": "Humus Tabağı Üstü Dilimlenmiş Tavuk Döner, Maydanoz ve Nar Sos",
+    "Arabic Description": "طبق حمص مع شرائح شاورما الدجاج - بقدونس وصلصة الرمان.",
+    "Photo URL": "https://drive.google.com/file/d/1RXSf5c2Upj_Mba3xVqyKQ4dDspheC_JO/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "شاورما اكسترا",
+    "Turkish Name": "Ekstra Döner",
+    "Price": "375",
+    "Turkish Description": "Tavuk Döner (4 Parça), Kaşar Peyniri, Mantar, Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شاورما دجاج (4 قطع) جبن كاشار - فطر - مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1DIlUW_gnedkZGS-zUvfQftTJnSo4kRIQ/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "وجبة شاورما سمون",
+    "Turkish Name": "Sandviç Döner Porsiyon",
+    "Price": "275",
+    "Turkish Description": "Tavuk Döner, Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شاورما دجاج مع مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1NUu1lFlo8KPvj3lxkRXozmopY-E_6dSf/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "وجبة شاورما تشيز",
+    "Turkish Name": "Peynirli Döner Dürüm Porsiyon",
+    "Price": "300",
+    "Turkish Description": "Orijinal Baharatlarla Marine Edilmiş İnce Dilimlenmiş Tavuk Parçaları, Mozzarella Peyniri Dilimleri, Sarımsaklı Mayonez ve Çıtır Patates",
+    "Arabic Description": "قطع دجاج متبلة بتوابل أصلية - شرائح جبن الموزاريلا - صلصة الثوم وبطاطس مقرمشة.",
+    "Photo URL": "https://drive.google.com/file/d/1NMncioEGOROUVVxiY8sTCaymoWn97lr6/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "شاورما عربي",
+    "Turkish Name": "Arap Döner",
+    "Price": "230",
+    "Turkish Description": "Tavuk Döner (6 Parça), Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شاورما دجاج (6 قطع) مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1jkMlDETZ0hy7qC2f93KA15kZ5YkkVCB5/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "وجبة شاورما فرط",
+    "Turkish Name": "Sade Döner Porsiyon",
+    "Price": "375",
+    "Turkish Description": "Dilimlenmiş Tavuk Döner (200 g), Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شرائح شاورما دجاج (200 جرام) مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1306yHt3krDghC0J8bvTZGOQbseTAtkVp/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "رز مع شاورما",
+    "Turkish Name": "Pilav Üstü Döner",
+    "Price": "315",
+    "Turkish Description": "Soslu Pilav Üstü Tavuk Döner",
+    "Arabic Description": "شاورما دجاج فوق الأرز بالصلصة.",
+    "Photo URL": "https://drive.google.com/file/d/1Z6TfhmPTq4X3vVF_kqoryNkHUKJCqewi/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "شاورما عربي دبل",
+    "Turkish Name": "Double Arap Döner porsiyon",
+    "Price": "375",
+    "Turkish Description": "Tavuk Döner (12 Parça), Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شاورما دجاج (12 قطعة) مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1QEiQM0Y_0ytOcTk6CAnmocSET6JyF1qh/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "شاورما بانيه",
+    "Turkish Name": "Döner Banee porsiyon",
+    "Price": "375",
+    "Turkish Description": "Kızarmış Tavuk Döner Dürüm (90 g), Kaşar Peyniri, Mantar, Sarımsaklı Mayonez, Patates Kızartması, Turşu, Coleslaw, Sebze, Acılı Lavaş (1 dilim)",
+    "Arabic Description": "شاورما دجاج ملفوفة (90 جرام) جبن كاشار - فطر - مايونيز بالثوم - بطاطس مقلية - مخلل - كولسلو - خضروات - خبز لافاش حار (شريحة واحدة).",
+    "Photo URL": "https://drive.google.com/file/d/1cI6mrTrmGX4vZgYmwD8v6h1emL1eYaMj/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "منسف رز وشاورما  2 شخص",
+    "Turkish Name": "Pilav Üstü Döner Tepsi",
+    "Price": "995",
+    "Turkish Description": "Soslu Pilavüstü Tavuk Döner",
+    "Arabic Description": "شاورما دجاج فوق الأرز بالصلصة.",
+    "Photo URL": "https://drive.google.com/file/d/1nQQd2y9nDkU3hO_t6oWR3cRLhvhLhEQ0/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "ملكية شاورما  2 شخص",
+    "Turkish Name": "Kral Porsiyon (2 Kişilik)",
+    "Price": "1335",
+    "Turkish Description": "Soslu Pilav Üstü Tavuk Dönerr, 2 Arap Döner, 1 Ekstra Döner, Sarımsaklı Krema, Acı Sarımsaklı Krema, Coleslaw, Karışık Sebzeler, Patates",
+    "Arabic Description": "رز مع شرحات شاورما - 2 شاورما عربي - 1 شاورما اكسترا  - مقبلات كريم ثوم - كريم ثوم حار  - كول سلو - خضار مشكلة - بطاطا",
+    "Photo URL": "https://drive.google.com/file/d/1FeoTYzFBLGPC6wmCAAnF-2venoq3uhbp/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "وجبة ايام شامية",
+    "Turkish Name": "Eyam Şamiya Porsiyon",
+    "Price": "375",
+    "Turkish Description": "Arap Döner Sandviç, Pilav Üstü Tavuk Döner, Patates, Sarımsaklı Mayonez, Coleslaw, Turşu",
+    "Arabic Description": "سندويش شاورما عربي - رز مع شرحات شاورما - بطاطا - كريم ثوم - كول سلو - مخلل",
+    "Photo URL": "https://drive.google.com/file/d/1ZoI9eNBiqUpEIEMv3D5rpBWTETRdW3Aw/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "وجبه اصابع شاورما",
+    "Turkish Name": "Şavurma Parmakları Porsiyon",
+    "Price": "350",
+    "Turkish Description": "3 Döner Parmak, Kızarmış Patates, Sarımsaklı Mayonez, Turşu",
+    "Arabic Description": "3 أصابع شاورما - بطاطا مقلية - كريم ثوم - مخلل",
+    "Photo URL": "https://drive.google.com/file/d/1IuQPjvIBVERWNKBGjtEL0YyyJ-_R7vWc/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "برغر شاورما",
+    "Turkish Name": "Şavurma Burger",
+    "Price": "250",
+    "Turkish Description": "Sarımsaklı Mayonez, Marul, Turşu, Dilimlenmiş Döner, Cheddar Sosu, Hamburger Ekmeği",
+    "Arabic Description": "كريم ثوم - خس - مخلل - شرحات شاورما - صوص شيدر -  خبز البرغر",
+    "Photo URL": "https://drive.google.com/file/d/19B0eK8Q0Lg-NMmop5WKVPVje1FQB5aN3/view?usp=drive_link",
+    "category": "DÖNER"
+  },
+  {
+    "Arabic Name": "بيتزا فصول",
+    "Turkish Name": "Dört Mevsim Pizza",
+    "Price": "365",
+    "Turkish Description": "Özel Pizza Sosu - Kaşar Peyniri - Mantar - Yeşiı Biber - Siyah Zeytin Ve Kekik Baharatlı",
+    "Arabic Description": "صلصة بيتزا خاصة - جبن قشقوان - فطر - فلفل أخضر - زيتون أسود - اوريغانو",
+    "Photo URL": "https://drive.google.com/file/d/13A7KNdactVeeckpV5HCa6ZPZ_FbF3RB6/view?usp=drive_link",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "بيتزا فيليديفيا",
+    "Turkish Name": "Filadelfia Pizza",
+    "Price": "365",
+    "Turkish Description": "Özel Pizza Sosu - Kaşar Peyniri - Şiş Tavuk - Kırmızı Biber - Yeşil Biber - Mısır Ve Kekik Baharatlı",
+    "Arabic Description": "صلصة بيتزا خاصة - جبن قشقوان - دجاج مشوي - فلفل أحمر - فلفل أخضر - ذرة - اوريغانو",
+    "Photo URL": "https://drive.google.com/file/d/1PSSsPnFOOxuyYW-FOFF0fB4KLIvdfFfV/view?usp=sharing",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "بيتزا شرحات شاورما",
+    "Turkish Name": "Döner Pizza",
+    "Price": "365",
+    "Turkish Description": "Özel Pizza Sosu - Kaşar Peyniri - Tavuk Döner (100 G) Ve Kekik Baharatlı",
+    "Arabic Description": "صلصة بيتزا خاصة - جبن قشقوان - شاورما دجاج (100 غ) - اوريغانو",
+    "Photo URL": "https://drive.google.com/file/d/16BjfbaCYa5kisBCETcq3Vzv0fFnIrQX2/view?usp=drive_link",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "بيتزا مارغريتا",
+    "Turkish Name": "Margarita Pizza",
+    "Price": "365",
+    "Turkish Description": "Özel Pizza Sosu - Kaşar Peyniri Ve Kekik Baharatlı",
+    "Arabic Description": "صلصة بيتزا خاصة - جبن قشقوان ومتبّل - اوريغانو",
+    "Photo URL": "https://drive.google.com/file/d/1BknKdbDIpcZeBE9Sm2hKM4Iyaj9BX-Jn/view?usp=drive_link",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "بيتزا ايام شامية",
+    "Turkish Name": "Eyam Şamiye Pizza",
+    "Price": "385",
+    "Turkish Description": "Özel Pizza Sosu  - iki kat mozzarella peyniri ve karışık sebze",
+    "Arabic Description": "صلصة طماطم - طبقتان من جبن الموزاريلا وخضروات مشكلة على عجينة رقيقة ومقرمشة",
+    "Photo URL": "https://drive.google.com/file/d/1gq5WPsDtkH9aGcGmGMPr2Hb11LZbxU9h/view?usp=drive_link",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "بيتزا سجق",
+    "Turkish Name": "Sucuklu Pizza",
+    "Price": "365",
+    "Turkish Description": "Özel Pizza Sosu-sucuk - sarımsak - kaşar peyniri",
+    "Arabic Description": "لحم طري - ثوم - توابل أصلية وطبقة من جبن القشقوان اللذيذ محشوة في عجينة رقيقة",
+    "Photo URL": "https://drive.google.com/file/d/1L3MslIPoPS_dBtVg509WuZqBgTzJdPlA/view?usp=drive_link",
+    "category": "PIZZA"
+  },
+  {
+    "Arabic Name": "وجبة كوردون بللو",
+    "Turkish Name": "Cordon Bleu Porsiyon",
+    "Price": "425",
+    "Turkish Description": "Kaşar ve Mantar Doldurulmuş Tavuk Göğsü - Beşamel Sosu - Patates Kızartması - makarna",
+    "Arabic Description": "صدر دجاج محشو بجبن الكاشار والفطر - صلصة البشاميل - بطاطس مقلية - سلطة كولسلو - ومايونيز بالثوم.",
+    "Photo URL": "https://drive.google.com/file/d/1kBTgayropPMFXHOP2h70x62MHwlD5YqE/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "جوانح مقلية",
+    "Turkish Name": "Kızarmış Kanat Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(6 Adet) Kanat- Patates Kızartması - Özel Baharatlı - Turşu - Coleslaw - Sarımsaklı Mayonez",
+    "Arabic Description": "(6 قطع) أجنحة متبلة بتوابل خاصة - مخلل - سلطة كولسلو - مايونيز بالثوم - ولفافة خبز واحدة.",
+    "Photo URL": "https://drive.google.com/file/d/1k4lhcyLWOWrZyrwoS5s13o_-4Yz-fSML/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة اصابع دجاج",
+    "Turkish Name": "Tavuk Parmakları Porsiyon",
+    "Price": "395",
+    "Turkish Description": "( 4 Adet) Crispy Parmak- Kızarmış Patates- makarna- Cheddar Sosu- Sarımsaklı Mayonez",
+    "Arabic Description": "2 كريم ثوم - 1 هني ماستر - 1 كوكتيل - بطاطا مقلية - 4 أصابع كريسبي - صوص شيدر",
+    "Photo URL": "https://drive.google.com/file/d/1VduRAEe6yr2EF-nX541IBBXCrlsJzIz4/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة زيورخ",
+    "Turkish Name": "Zürih Porsiyon",
+    "Price": "395",
+    "Turkish Description": "Tavuk Özel Zürih Sosu - Soslu Pilav Özel Baharatlı .",
+    "Arabic Description": "دجاج مع صلصة زوريخ الخاصة - وأرز بالصلصة المتبل بتوابل خاصة.",
+    "Photo URL": "https://drive.google.com/file/d/1SNioeBFBTb_E2ZANth5EBx6t1bx7Bl03/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة اصابع سمك",
+    "Turkish Name": "Balık Parmakları Porsiyon",
+    "Price": "475",
+    "Turkish Description": "( 3 Adet) Kızarmış Balık Filetosu - Roka Salatası - Tartare Sosu - Kızarmış Patates - Limon",
+    "Arabic Description": "3 أصابع فيليه سمك مقلية - سلطة جرجير - صوص تارتار - بطاطا مقلية - ليمون",
+    "Photo URL": "https://drive.google.com/file/d/10HUwiUP9qUJK5Xsi9-j-wqfoqyJtRXBu/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "نصف بروستد",
+    "Turkish Name": "Broasted Porsiyon",
+    "Price": "380",
+    "Turkish Description": "(4 Adet) Kemikli Tavuk - Özel Baharatlı - Yuvarlak Patates Kızartması - Turşu - Coleslaw - Sarımsaklı Mayonez",
+    "Arabic Description": "(4 قطع) دجاج بالعظم متبل بتوابل خاصة - بطاطس مقلية مدورة - مخلل - سلطة كولسلو - ومايونيز بالثوم - ولفافة خبز واحدة.",
+    "Photo URL": "https://drive.google.com/file/d/1gtLZhOrT6cLk5xeqsH49-lOz4nqC3Cgr/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة اسكالوب",
+    "Turkish Name": "Şinitzel Porsiyon",
+    "Price": "395",
+    "Turkish Description": "( 2 Adet) Kızarmış tavuk Göğüs -  Patates Kızartması - makarna  - sarımsak sosu",
+    "Arabic Description": "قطع دجاج مغموسة بالجبن والكريمة - بطاطس مقرمشة - سلطة ملفوف - وصلصة الثوم.",
+    "Photo URL": "https://drive.google.com/file/d/1Eux0IYaEIL0UJsUz17U0U9cHZb7DrdiE/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة مندي",
+    "Turkish Name": "Mandi Porsiyon",
+    "Price": "299",
+    "Turkish Description": "Mandi Pilavı - Baharatlar - Tam Tavuk Budu - Özel Sos",
+    "Arabic Description": "رز مندي - بهارات - فخذ دجاج كامل - صوص خاص",
+    "Photo URL": "https://drive.google.com/file/d/1HfaXhFLIwlD0v2haknNkzFxb0TCBZgZ9/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "نصف مسحب",
+    "Turkish Name": "Fırında Yarım Tavuk Porsiyon",
+    "Price": "365",
+    "Turkish Description": "Yarım Piliç - Sebzeler - Fırında Kızarmış Pilav - Özel Sos",
+    "Arabic Description": "نص فروج - خضار - رز مشوي بالفرن - صوص خاص",
+    "Photo URL": "https://drive.google.com/file/d/1G6J7Cb52PogzN4OKmfn6BtUgR1zdf0uP/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة سوبريم",
+    "Turkish Name": "Suprem Porsiyon",
+    "Price": "395",
+    "Turkish Description": "( 2 Roll) Kaşar Tavuk - Özel Baharatlı  - Patates Kızartması - makarna - Sarımsaklı Mayonez",
+    "Arabic Description": "دجاج بالكاشار (2 رول) - متبل بتوابل خاصة - سلطة كولسلو - مايونيز بالثوم - وبطاطس مقلية.",
+    "Photo URL": "https://drive.google.com/file/d/1MgI04MsnIwBjgtUtEt4E_RLKfkph4umn/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة فاهيتا جاج",
+    "Turkish Name": "Tavuk Fajita Porsiyon",
+    "Price": "395",
+    "Turkish Description": "Izgara Tavuk Parçaları - Kırmızı Biber - Yeşil Biber - Mantar - Mozzarella Peyniri - Özel Sos - Patates - Pirinç",
+    "Arabic Description": "قطع دجاج مشوية - فليفلة حمراء - فليفلة خضراء - فطر - جبنة موزريلا - صوص خاص - بطاطا - رز",
+    "Photo URL": "https://drive.google.com/file/d/18eBv0eL79E9ipOQmu9N05Vj6xrEhRwVE/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "شرحات مطفاية دجاج",
+    "Turkish Name": "sarımsaklı tavuk Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(4 Parça) Sarımsaklı Tavuk  - Özel Sosu - Pilav - Özel Baharat - Patates Kızartması",
+    "Arabic Description": "صدر دجاج بالثوم - صلصة خاصة - أرز - توابل خاصة - بطاطس مقلية - سلطة كولسلو - ومايونيز بالثوم.",
+    "Photo URL": "https://drive.google.com/file/d/1c7oMG_oNgISXfizdRU4caB5OUcFX63ws/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة زنجر",
+    "Turkish Name": "Zenjer Porsiyon",
+    "Price": "395",
+    "Turkish Description": "( 4 Adet) Zinger Parmak - Kızarmış Patates - makarna-Sarımsaklı Mayonez  - Bal Master - Dinamik Sos - Salam - Hindi - Sriracha Sosu",
+    "Arabic Description": "4 أصابع زنجر  - بطاطا مقلية - كريم ثوم - هني ماستر - صوص دايناميك - سلامي - حبش - صوص سيراتشا",
+    "Photo URL": "https://drive.google.com/file/d/12nBVVFkXC9rRUbJeXxyizGqmwgLTqXVI/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "لاروشا",
+    "Turkish Name": "Laroşa Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(8 Adet) Parmak Tavuk - Patates Kızartması - makarna - Özel Baharatlı - Turşu  - Sarımsaklı Mayonez",
+    "Arabic Description": "(8 قطع) أعواد دجاج متبلة بتوابل خاصة - مخلل - سلطة كولسلو - مايونيز بالثوم - ولفافة خبز واحدة.",
+    "Photo URL": "https://drive.google.com/file/d/1-56kmNiqtA9pKeE_Srz-Web_NZY0UNSP/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة فرانشيسكو",
+    "Turkish Name": "Françesko Porsiyon",
+    "Price": "395",
+    "Turkish Description": "Izgara Tavuk - Mantar - Mısır - Mozzarella Peyniri - Soya Sosu - Patates - Pirinç",
+    "Arabic Description": "دجاج مشوي - فطر - ذرة - جبنة موزريلا - صوص الصويا  - بطاطا - رز",
+    "Photo URL": "https://drive.google.com/file/d/18eBv0eL79E9ipOQmu9N05Vj6xrEhRwVE/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة مكسيكي",
+    "Turkish Name": "Meksikano Porsiyon",
+    "Price": "395",
+    "Turkish Description": "Izgara Tavuk Parçaları - Kırmızı Biber - Yeşil Biber - Mantar - Mozzarella Peyniri - Özel Sos - Patates - Pirinç - Sriracha Sos - Mısır",
+    "Arabic Description": "قطع دجاج مشوية - فليفلة حمراء - فليفلة خضراء - فطر - جبنة موزريلا - صوص خاص - بطاطا - رز - صوص سيراتشة - ذرة",
+    "Photo URL": "https://drive.google.com/file/d/1-UCWe2xOL38I_NSde3M2_vgyK1JIYyBv/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "ملكية ايام شامية 2شخص",
+    "Turkish Name": "Kral  Menu 2kişi",
+    "Price": "1295",
+    "Turkish Description": "Kabsa Pilavı - Laroscha - Kızarmış Patates - 2 Kıtır Parça - 2 Supreme Parça - Fajita - Patates - Sarımsaklı Krema - Lahana Salatası - Özel Sos",
+    "Arabic Description": "رز كبسة - لاروشا - بطاطا بروستد - 2 قطعة كريسبي - 2 قطعة سوبريم - فاهيتا - بطاطا - كريم ثوم - كول سلو - صوص خاص",
+    "Photo URL": "https://drive.google.com/file/d/1WI48_y2SrxBw_sDLuvLthApvTL07TnBz/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "جوانح مقلية سبايسي",
+    "Turkish Name": "Acı Soslu Kızarmış Kanat Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(6 Adet) Kızarmış Kanat- Patates Kızartması - Özel Baharatlı - Turşu - Coleslaw - Sarımsaklı Mayonez",
+    "Arabic Description": "6 قطع جوانح مقلية - بطاطا بروستد - كول سلو - ثوم - مخلل - صوص سبايسي",
+    "Photo URL": "https://drive.google.com/file/d/1KVkR9bwPB6YzJ1TbHtZ0QycCssylb8nE/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "قريدس بانكو",
+    "Turkish Name": "Kızarmış Karides Porsiyon",
+    "Price": "645",
+    "Turkish Description": "(10 Parça) Kızarmış Pane Karides - Patates - Dinamik Sos - Tartar Sos",
+    "Arabic Description": "10 قطع قريدس بانيه مقلية - بطاطا - صوص دايناميك - صوص تارتار",
+    "Photo URL": "https://drive.google.com/file/d/1g5ODn5vgyBySUdJnrTRtBVAIlwi3aB4w/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "تشكن ماشروم",
+    "Turkish Name": "Mantarlı Tavuk Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(4 Adet) Tavuk Fileto-İnce Patates Cipsi -  - Mantar Sosu - Mozzarella Peyniri - Beyaz Pirinç",
+    "Arabic Description": "اصابع بطاطا شيبس رفيعة - 4 فتايل دجاج - صوص مشروم - جبنة مورزيلا - رز أبيض",
+    "Photo URL": "https://drive.google.com/file/d/1QSQTMFtcLus5xC6Yio3EMX6x5bW88wCS/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "تشكن بتر ليمون",
+    "Turkish Name": "Limonlu Tereyağlı Tavuk Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(4 Adet) Tavuk Fileto-Patates Püresi - Tereyağı Limon Sosu - Beyaz Pirinç",
+    "Arabic Description": "بطاطا بوريه - 4 فتايل دجاج مشوية - صوص بتر ليمون - رز أبيض",
+    "Photo URL": "https://drive.google.com/file/d/13FVbsB40U9KlMqQ2WUFRza9q5ub4tOF9/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "تشكن ماسترد",
+    "Turkish Name": "Hardallı Tavuk Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(4 Adet) Tavuk Fileto-Patates Cipsi - Hardal Sosu - Beşamel - Beyaz Pirinç",
+    "Arabic Description": "بطاطا شيبس - 4 فتايل دجاج مقلية - صوص خردل - باشاميل  - رز أبيض",
+    "Photo URL": "https://drive.google.com/file/d/1c7oMG_oNgISXfizdRU4caB5OUcFX63ws/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "تشكن اوريغانو",
+    "Turkish Name": "Kekikli Tavuk Porsiyon",
+    "Price": "395",
+    "Turkish Description": "(4 Adet) Tavuk Fileto-Patates Cipsi  - Kekik Oregano Sosu - Beşamel - Beyaz Pirinç",
+    "Arabic Description": "بطاطا شيبس - 4 فتايل دجاج مقلية - صوص اوريغانو بالزعتر - باشاميل  - رز أبيض",
+    "Photo URL": "https://drive.google.com/file/d/1ECy9fx2WtGqPbz9djRqLmv9OjIE-NLw4/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "تشكن  تشاينيز",
+    "Turkish Name": "Çin Yemeği Porsiyon",
+    "Price": "395",
+    "Turkish Description": "Tavuk Parçaları - Soğan - Sarımsak - Renkli Biberler - Taze Zencefil - Havuç - Susam - Susam Yağı - İstiridye Sosu - Peynir - Beyaz Pirinç",
+    "Arabic Description": "قطع دجاج - بصل - ثوم - فليفلة ملونة - زنجبيل أخضر - جزر -  سمسم - زيت السمسم - صوص المحار - جبنة - رز أبيض",
+    "Photo URL": "https://drive.google.com/file/d/1xk-Y60Z-PqAsIqC23J7vkWAuFUJ3pHJq/view?usp=drive_link",
+    "category": "BATI ANA YEMEKLER"
+  },
+  {
+    "Arabic Name": "كباب هندي مع الارز",
+    "Turkish Name": "Pilavlı Hint Kebabı",
+    "Price": "595",
+    "Turkish Description": "200 gr Hint Kebap Sosu - 200 gr Kuzu Eti - Beyaz Pilav - Kuruyemiş",
+    "Arabic Description": "200 غ صوص كباب هندي - 200 غ لحم غنم - رز أبيض - مكسرات",
+    "Photo URL": "https://drive.google.com/file/d/1_B2UMNmEhX_kszHY5yuQC83GLMViq7Ub/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "مقلوبة الباذنجان لحم",
+    "Turkish Name": "Patlıcanlı Etli Maklube",
+    "Price": "595",
+    "Turkish Description": "Patlıcan - Pilav - Et - Kuruyemiş - Cacık",
+    "Arabic Description": "باذنجان - رز - لحمة - مكسرات - لبن بخيار",
+    "Photo URL": "https://drive.google.com/file/d/1jTcSpWu6b6dsT1iLEdBJBzW3tLu_9ffX/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "أوزي باللحم",
+    "Turkish Name": "Etli Özi",
+    "Price": "595",
+    "Turkish Description": "2 Dolma Poşeti - Bezelye - Et - Kuruyemiş - Cacık",
+    "Arabic Description": "2 صرة محشية رز - بازيلا - لحم - مكسرات - لبن بخيار",
+    "Photo URL": "https://drive.google.com/file/d/1CYWX1vPeIOmeCz599_vmDAmXs-mE8WYu/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "شيخ المحشي",
+    "Turkish Name": "Yoğurtlu Kabak",
+    "Price": "595",
+    "Turkish Description": "4 Parça Dolma Kabak - Et ve Soğan - Beyaz Pilav - Pişmiş Yoğurt - Kuruyemiş",
+    "Arabic Description": "4 قطع كوسا محشية لحمة وبصل  - رز أبيض - لبن مطبوخ - مكسرات",
+    "Photo URL": "https://drive.google.com/file/d/1RM_ri_nHzXIzLnJzBCUJbQuCAKYCcn1h/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "كبة لبنية",
+    "Turkish Name": "Yoğurtlu Kubbi",
+    "Price": "595",
+    "Turkish Description": "5 Dolma Parçası - Et - Ceviz ve Soğan - Pişmiş Yoğurt - Pilav - Kuruyemiş",
+    "Arabic Description": "5 قطع محشية لحمة وجوز وبصل - لبن مطبوخ - رز - مكسرات",
+    "Photo URL": "https://drive.google.com/file/d/1BudMoXORbHRwBCWVGqqsLm8ufFV5wJ3S/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "يبرق باللحم",
+    "Turkish Name": "Etli Yaprak Sarma",
+    "Price": "685",
+    "Turkish Description": "Pirinç ve kıyma ile doldurulmuş üzüm yaprakları ve et dilimleri",
+    "Arabic Description": "ورق عنب محشو بالأرز واللحم المفروم - وشرائح اللحم.",
+    "Photo URL": "https://drive.google.com/file/d/1BadCnrEsXPgnlyppOK2IhxDnGNLFagFK/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "لحمة بلصحن",
+    "Turkish Name": "Tepside Et",
+    "Price": "545",
+    "Turkish Description": "250 gr Kuzu Eti Fırında - Yeşil Biber - Domates - Turşu - Limon - Nar Ekşisi",
+    "Arabic Description": "250 غ لحمة غنم بالفخارة - فليفلة خضراء - بندورة - مخلل - ليمون - دبس رمان",
+    "Photo URL": "https://drive.google.com/file/d/1GSZsmlRTOeI0UUOFXn-r7oTaVXU_ufrh/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "شاكرية باللحم",
+    "Turkish Name": "Etli Şakiriyeh",
+    "Price": "595",
+    "Turkish Description": "200 gr Haşlanmış Et ve Parça Et - Kuruyemiş - Beyaz Pilav - Pişmiş Yoğurt",
+    "Arabic Description": "200 غ لحمة مسلوقة و شقف - مكسرات - رز أبيض - لبن مطبوخ",
+    "Photo URL": "https://drive.google.com/file/d/1vYQ4xoDVwrXE2vz34_fEdfkJDSHwG3jc/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "وجبة سجقات",
+    "Turkish Name": "Mumbar",
+    "Price": "595",
+    "Turkish Description": "Pirinç ve Etle Doldurulmuş Mumbar - Özel Sos - Limon",
+    "Arabic Description": "سجقات محشية رز ولحم - صوص خاص - ليمون",
+    "Photo URL": "https://drive.google.com/file/d/1HgVZdxLdCSKLqy8z0G6t1F_zq3Zlhdzo/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "مندي لحم",
+    "Turkish Name": "Etli Mandi",
+    "Price": "685",
+    "Turkish Description": "Kuzu İncik - Mendi Pilavı - Sos",
+    "Arabic Description": "موزة لحم غنم - رز مندي - صوص",
+    "Photo URL": "https://drive.google.com/file/d/13QlXzGRhJ_6XJW7BRV4URehZBZBL4fgz/view?usp=drive_link",
+    "category": "ŞAM YEMEKLER"
+  },
+  {
+    "Arabic Name": "سمك على الفحم",
+    "Turkish Name": "Izgara Balık Porsiyon",
+    "Price": "720",
+    "Turkish Description": "Izgara Levrek - Tarator - Patates - Limon - Roka Salatası - Muhammara",
+    "Arabic Description": "سمكة شوبرا مشوية عالفحم - طرطور - بطاطا - ليمون - سلطة جرجير  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1zkmJsabXOAzKNiXkyiBlHAeLel1ioccy/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "نصف فروج علفحم",
+    "Turkish Name": "Kömürde Yarım Tavuk Izgara",
+    "Price": "450",
+    "Turkish Description": "Yarım Izgara Tavuk - Patates - Sarımsaklı Krema - Turşu - Lahana Salatası - Muhammara",
+    "Arabic Description": "نص فروجة مشوية عالفحم - بطاطا - كريم ثوم - مخلل - كول سلو  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1ILZCDLBUSBbupDXEY-kRGzHIAYFt1Z4s/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "جوانح مشوية",
+    "Turkish Name": "Izgara Kanat Porsiyon",
+    "Price": "399",
+    "Turkish Description": "8 Izgara Pane Kanat - Patates - Çoban Salata - Izgara Domates ve Soğan - Sarımsak - Patates - Muhammara",
+    "Arabic Description": "8 جوانح بانيه مشوية - بطاطا - بيواظ - خضرة مشوية بندورة وبصل - ثوم - بطاطا  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1Qm_vIbjACbFq1NGCNiSQMlKkMAf_w5Fo/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "وجبة شيش",
+    "Turkish Name": "Şiş Tavuk Porsiyon",
+    "Price": "385",
+    "Turkish Description": "3 Izgara Şiş - Sarımsaklı Krema - Patates - Lahana Salatası - Muhammara",
+    "Arabic Description": "3 اسياخ شيش مشوية - كريم ثوم - بطاطا - كول سلو  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1rFaLbkISLwkcXyb_TvAsOcgPFV9rsmp7/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "وجبة شقف",
+    "Turkish Name": "Kuşbaşı Porsiyon",
+    "Price": "735",
+    "Turkish Description": "3 Izgara Kuzu Şiş - Izgara Domates ve Soğan - Çoban Salata - Humus - Muhammara",
+    "Arabic Description": "3 اسياخ لحمة غنم مشوية - بندورة وبصل مشوية - بيواظ - مسبحة  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1E6t-SeDrc0Xe1519X2T5aPp4-xrBmX_5/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "مشاوي مشكلة اكسترا",
+    "Turkish Name": "Ekstra Karışık Izgara Porsiyon",
+    "Price": "995",
+    "Turkish Description": "Şişte Kibbeh - Şişte Et Parçaları - Şiş Kebap - Şiş Kanat - Şiş - Çoban Salata - Izgara Domates ve Soğan - Sarımsak - Patates - Muhammara",
+    "Arabic Description": "كبة عالسيخ - سيخ شقف - سيخ كباب - سيخ جوانح - سيخ شيش - بيواظ - خضرة مشوية بندورة وبصل - ثوم - بطاطا  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1K7VMo1rFEXDauEZhXPznsqWG5twaV7Kj/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "وجبة كباب",
+    "Turkish Name": "Kebab Porsiyon",
+    "Price": "545",
+    "Turkish Description": "3 Şiş Kebap - Izgara Domates ve Soğan - Çoban Salata - Humus - Muhammara",
+    "Arabic Description": "3 اسياخ كباب - بندورة وبصل مشوية - بيواظ - مسبحة  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1-vK61yJZbJqPxPTOwwqPwpX2dMQQXS6Q/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "منسف سمك2 شخص",
+    "Turkish Name": "2 Kişilik Balık Mansafı",
+    "Price": "1795",
+    "Turkish Description": "2 Levrek - Kabsa Pilavı - Roka Salatası - Tabbouleh - Humus - Limon - Tarator",
+    "Arabic Description": "2 سمكة شوبرا - رز كبسة - سلطة جرجير - تبولة - مسبحة - ليمون - طرطور",
+    "Photo URL": "https://drive.google.com/file/d/1qQKiHdf1aLDJS9ZPg948esfY7cmaLSWy/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "ملكية مشاوي 3 ش",
+    "Turkish Name": "3 Kişilik Karışık Izgara",
+    "Price": "3555",
+    "Turkish Description": "3 Şiş Kebap - 3 Şiş - 3 Şiş Et Parçaları - 3 Şiş Kanat - 3 Şişte Kibbeh - Çoban Salata - Izgara Domates ve Soğan - Fattoush - Tabbouleh - Humus - Mutabbal - Muhammara",
+    "Arabic Description": "3 سيخ كباب - 3 سيخ شيش - 3 سيخ شقف  3 سيخ جوانح - 3 سيخ كبة عالسيخ - بيواظ - خضرة مشوية بندورة وبصل - فتوش - تبولة - مسبحة - متبل  - محمرة",
+    "Photo URL": "https://drive.google.com/file/d/1Y5OgmC1j35kOGGpukcxH9GvmB2N2l49t/view?usp=drive_link",
+    "category": "IZGARA"
+  },
+  {
+    "Arabic Name": "منسف مندي لحم 2ش",
+    "Turkish Name": "2 Kişilik Etli Mendi Mansafı",
+    "Price": "1575",
+    "Turkish Description": "2 Kuzu İncik - Mendi Pilavı - Sos",
+    "Arabic Description": "2 موزة غنم - رز مندي - صوص",
+    "Photo URL": "https://drive.google.com/file/d/1L-5lc7zZa4a17yUFEtbeCcfVwDLxIV8D/view?usp=drive_link",
+    "category": "IZGARA"
+  }
+]
